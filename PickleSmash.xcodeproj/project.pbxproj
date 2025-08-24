@@ -1,0 +1,671 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		693369702E5B6E0800977B8F /* PickleSmash Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6933696F2E5B6E0800977B8F /* PickleSmash Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		693369712E5B6E0800977B8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 693369632E5B6E0800977B8F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6933696E2E5B6E0800977B8F;
+			remoteInfo = "PickleSmash Watch App";
+		};
+		6933697F2E5B6E0A00977B8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 693369632E5B6E0800977B8F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6933696E2E5B6E0800977B8F;
+			remoteInfo = "PickleSmash Watch App";
+		};
+		693369892E5B6E0A00977B8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 693369632E5B6E0800977B8F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6933696E2E5B6E0800977B8F;
+			remoteInfo = "PickleSmash Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		693369952E5B6E0A00977B8F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				693369702E5B6E0800977B8F /* PickleSmash Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		693369692E5B6E0800977B8F /* PickleSmash.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PickleSmash.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6933696F2E5B6E0800977B8F /* PickleSmash Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PickleSmash Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6933697E2E5B6E0A00977B8F /* PickleSmash Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "PickleSmash Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		693369882E5B6E0A00977B8F /* PickleSmash Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "PickleSmash Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		693369732E5B6E0800977B8F /* PickleSmash Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "PickleSmash Watch App";
+			sourceTree = "<group>";
+		};
+		693369812E5B6E0A00977B8F /* PickleSmash Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "PickleSmash Watch AppTests";
+			sourceTree = "<group>";
+		};
+		6933698B2E5B6E0A00977B8F /* PickleSmash Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "PickleSmash Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6933696C2E5B6E0800977B8F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6933697B2E5B6E0A00977B8F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		693369852E5B6E0A00977B8F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		693369622E5B6E0800977B8F = {
+			isa = PBXGroup;
+			children = (
+				693369732E5B6E0800977B8F /* PickleSmash Watch App */,
+				693369812E5B6E0A00977B8F /* PickleSmash Watch AppTests */,
+				6933698B2E5B6E0A00977B8F /* PickleSmash Watch AppUITests */,
+				6933696A2E5B6E0800977B8F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6933696A2E5B6E0800977B8F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				693369692E5B6E0800977B8F /* PickleSmash.app */,
+				6933696F2E5B6E0800977B8F /* PickleSmash Watch App.app */,
+				6933697E2E5B6E0A00977B8F /* PickleSmash Watch AppTests.xctest */,
+				693369882E5B6E0A00977B8F /* PickleSmash Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		693369682E5B6E0800977B8F /* PickleSmash */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 693369962E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash" */;
+			buildPhases = (
+				693369672E5B6E0800977B8F /* Resources */,
+				693369952E5B6E0A00977B8F /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				693369722E5B6E0800977B8F /* PBXTargetDependency */,
+			);
+			name = PickleSmash;
+			packageProductDependencies = (
+			);
+			productName = PickleSmash;
+			productReference = 693369692E5B6E0800977B8F /* PickleSmash.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		6933696E2E5B6E0800977B8F /* PickleSmash Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 693369922E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch App" */;
+			buildPhases = (
+				6933696B2E5B6E0800977B8F /* Sources */,
+				6933696C2E5B6E0800977B8F /* Frameworks */,
+				6933696D2E5B6E0800977B8F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				693369732E5B6E0800977B8F /* PickleSmash Watch App */,
+			);
+			name = "PickleSmash Watch App";
+			packageProductDependencies = (
+			);
+			productName = "PickleSmash Watch App";
+			productReference = 6933696F2E5B6E0800977B8F /* PickleSmash Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6933697D2E5B6E0A00977B8F /* PickleSmash Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 693369992E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch AppTests" */;
+			buildPhases = (
+				6933697A2E5B6E0A00977B8F /* Sources */,
+				6933697B2E5B6E0A00977B8F /* Frameworks */,
+				6933697C2E5B6E0A00977B8F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				693369802E5B6E0A00977B8F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				693369812E5B6E0A00977B8F /* PickleSmash Watch AppTests */,
+			);
+			name = "PickleSmash Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "PickleSmash Watch AppTests";
+			productReference = 6933697E2E5B6E0A00977B8F /* PickleSmash Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		693369872E5B6E0A00977B8F /* PickleSmash Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6933699C2E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch AppUITests" */;
+			buildPhases = (
+				693369842E5B6E0A00977B8F /* Sources */,
+				693369852E5B6E0A00977B8F /* Frameworks */,
+				693369862E5B6E0A00977B8F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6933698A2E5B6E0A00977B8F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6933698B2E5B6E0A00977B8F /* PickleSmash Watch AppUITests */,
+			);
+			name = "PickleSmash Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "PickleSmash Watch AppUITests";
+			productReference = 693369882E5B6E0A00977B8F /* PickleSmash Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		693369632E5B6E0800977B8F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					693369682E5B6E0800977B8F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6933696E2E5B6E0800977B8F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					6933697D2E5B6E0A00977B8F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6933696E2E5B6E0800977B8F;
+					};
+					693369872E5B6E0A00977B8F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 6933696E2E5B6E0800977B8F;
+					};
+				};
+			};
+			buildConfigurationList = 693369662E5B6E0800977B8F /* Build configuration list for PBXProject "PickleSmash" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 693369622E5B6E0800977B8F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6933696A2E5B6E0800977B8F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				693369682E5B6E0800977B8F /* PickleSmash */,
+				6933696E2E5B6E0800977B8F /* PickleSmash Watch App */,
+				6933697D2E5B6E0A00977B8F /* PickleSmash Watch AppTests */,
+				693369872E5B6E0A00977B8F /* PickleSmash Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		693369672E5B6E0800977B8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6933696D2E5B6E0800977B8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6933697C2E5B6E0A00977B8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		693369862E5B6E0A00977B8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6933696B2E5B6E0800977B8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6933697A2E5B6E0A00977B8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		693369842E5B6E0A00977B8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		693369722E5B6E0800977B8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6933696E2E5B6E0800977B8F /* PickleSmash Watch App */;
+			targetProxy = 693369712E5B6E0800977B8F /* PBXContainerItemProxy */;
+		};
+		693369802E5B6E0A00977B8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6933696E2E5B6E0800977B8F /* PickleSmash Watch App */;
+			targetProxy = 6933697F2E5B6E0A00977B8F /* PBXContainerItemProxy */;
+		};
+		6933698A2E5B6E0A00977B8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6933696E2E5B6E0800977B8F /* PickleSmash Watch App */;
+			targetProxy = 693369892E5B6E0A00977B8F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		693369902E5B6E0A00977B8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		693369912E5B6E0A00977B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		693369932E5B6E0A00977B8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleSmash;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Vyperlink.PickleSmash.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		693369942E5B6E0A00977B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleSmash;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Vyperlink.PickleSmash.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		693369972E5B6E0A00977B8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleSmash;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Vyperlink.PickleSmash;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		693369982E5B6E0A00977B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				INFOPLIST_KEY_CFBundleDisplayName = PickleSmash;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Vyperlink.PickleSmash;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6933699A2E5B6E0A00977B8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Vyperlink.PickleSmash-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickleSmash Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickleSmash Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		6933699B2E5B6E0A00977B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Vyperlink.PickleSmash-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickleSmash Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickleSmash Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		6933699D2E5B6E0A00977B8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Vyperlink.PickleSmash-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "PickleSmash Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		6933699E2E5B6E0A00977B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DN8NLLRZLQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Vyperlink.PickleSmash-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "PickleSmash Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		693369662E5B6E0800977B8F /* Build configuration list for PBXProject "PickleSmash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				693369902E5B6E0A00977B8F /* Debug */,
+				693369912E5B6E0A00977B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		693369922E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				693369932E5B6E0A00977B8F /* Debug */,
+				693369942E5B6E0A00977B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		693369962E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				693369972E5B6E0A00977B8F /* Debug */,
+				693369982E5B6E0A00977B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		693369992E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6933699A2E5B6E0A00977B8F /* Debug */,
+				6933699B2E5B6E0A00977B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6933699C2E5B6E0A00977B8F /* Build configuration list for PBXNativeTarget "PickleSmash Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6933699D2E5B6E0A00977B8F /* Debug */,
+				6933699E2E5B6E0A00977B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 693369632E5B6E0800977B8F /* Project object */;
+}
